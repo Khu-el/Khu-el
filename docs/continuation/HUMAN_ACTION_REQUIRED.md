@@ -85,7 +85,17 @@ suggest a domain is attached when it is not.
 
 ---
 
-## 3. Resolve the two NTE Command Centers — PR #4 has now merged
+## 3. ~~Resolve the two NTE Command Centers~~ — closed: its own Verify row is met (recorded 2026-11-30)
+
+> **Update 2026-11-30 (ST-NTE-001 run 6) — closed by re-check, not by instruction.** This item's
+> **Verify** row asks that `docs/DOMAIN_NETWORK.md` name which copy holds the Command Center and
+> that the other be archived or annotated. Both hold: `DOMAIN_NETWORK.md` lists
+> `Khu-el/NTE-Command-Center` as *"Private repo — superseded generation, see SC-03"* (read this run,
+> `DOCUMENT-STATED`), and item 10 records the repository archived on 2026-10-04 via `gh api`
+> (`SYSTEM-RECORDED` by that session; not re-read here — the repository is outside this run's
+> GitHub scope). `SOURCE_CONFLICTS.md` SC-03 has read *closed 2026-10-04* since then. The condition
+> was met eight weeks before this row said so; it was carried forward by runs 1–5 unnoticed. The
+> original record follows, unchanged.
 
 | | |
 |---|---|
@@ -240,6 +250,15 @@ a ✅ (§1).
 ---
 
 ## 8. Re-create the ST-NTE-001 Routine with connectors attached
+
+> **Update 2026-11-16 (ST-NTE-001 run 4) — narrowed, not closed.** The session this Routine fired
+> on 2026-11-16 **held the GitHub MCP tools** (`mcp__github__*`) and used them: open-PR lists for all
+> three repositories and `main`'s workflow runs were read directly (`VERIFIED` — the calls returned).
+> Same Routine ID, so how the connector came to be attached is ⚪ UNKNOWN. **Step 7's PR/CI half now
+> runs.** **Step 5 still does not:** no Routines-listing tool was present (the `claude-code-remote`
+> connector exposed only PR subscription), so the Routine reconciliation stays ⚪ UNKNOWN and SC-07's
+> count is still unverified. The remaining ask is the Routines connector only. Run 4 of this blocker
+> being open — it is carried under the 2026-10-03 standing instruction, not re-raised.
 
 | | |
 |---|---|
