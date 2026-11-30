@@ -85,7 +85,17 @@ suggest a domain is attached when it is not.
 
 ---
 
-## 3. Resolve the two NTE Command Centers — PR #4 has now merged
+## 3. ~~Resolve the two NTE Command Centers~~ — closed: its own Verify row is met (recorded 2026-11-30)
+
+> **Update 2026-11-30 (ST-NTE-001 run 6) — closed by re-check, not by instruction.** This item's
+> **Verify** row asks that `docs/DOMAIN_NETWORK.md` name which copy holds the Command Center and
+> that the other be archived or annotated. Both hold: `DOMAIN_NETWORK.md` lists
+> `Khu-el/NTE-Command-Center` as *"Private repo — superseded generation, see SC-03"* (read this run,
+> `DOCUMENT-STATED`), and item 10 records the repository archived on 2026-10-04 via `gh api`
+> (`SYSTEM-RECORDED` by that session; not re-read here — the repository is outside this run's
+> GitHub scope). `SOURCE_CONFLICTS.md` SC-03 has read *closed 2026-10-04* since then. The condition
+> was met eight weeks before this row said so; it was carried forward by runs 1–5 unnoticed. The
+> original record follows, unchanged.
 
 | | |
 |---|---|
