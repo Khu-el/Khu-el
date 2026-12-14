@@ -118,7 +118,7 @@ should be built** — most entries are ⚪ UNKNOWN provenance (see `SOURCE_CONFL
 | Neterverse control-plane bus (`.neterverse/`) | `Khu-el/Khu-el` | **IN PROGRESS** | `validate` and `audit` pass; live observation layer empty by design |
 | Mental Performance Playbook | `Khu-el/Mental-Alchemy` | **IN PROGRESS** | `npm run check` passes; deliberately unpublished |
 | Neterverse DAO portal | `Khu-el/Neterverse_DAO` | **READY FOR HUMAN APPROVAL** | Page check passes; publishing is a §10 human decision, and this repo's purpose is public-facing material |
-| GitHub Pages deployment of the four apps | `Khu-el/Khu-el` | **BLOCKED — EXTERNAL DEPENDENCY** | Every run since 2026-08-19 fails at `configure-pages`; Pages is not enabled. See `HUMAN_ACTION_REQUIRED.md` |
+| GitHub Pages deployment of the four apps | `Khu-el/Khu-el` | **BLOCKED — EXTERNAL DEPENDENCY** | Every run since 2026-08-19 fails at `configure-pages`; Pages is not enabled. See `HUMAN_ACTION_REQUIRED.md` *(2026-09-21. **Stale — corrected 2026-11-30, ST-NTE-001 run 6:** Pages was enabled 2026-09-23 (`HUMAN_ACTION_REQUIRED.md` #1, closed); the deploy workflow last succeeded at `fd74955` on 2026-11-24 (`SYSTEM-RECORDED`, Actions API) and `npm run check:live` exited 0 this run — landing page, every app and every asset 200 (`VERIFIED`). Status now **DEPLOYED** at the project-site URL; the custom domain is the row below.)* |
 | Backend deployment (Fly.io) | `Khu-el/Khu-el` | **BLOCKED — CREDENTIAL** | `Dockerfile` and `fly.toml` exist; no deployment; secrets are platform-set |
 | Custom domains (`apps.` / `api.excellencedistrict.org`) | — | **BLOCKED — EXTERNAL DEPENDENCY** | DNS records not created; `docs/DOMAIN_NETWORK.md` has the rows |
 | Everything else named in the directive | — | **BLOCKED — SOURCE/EVIDENCE** | Not found in any reachable repository; see `SOURCE_CONFLICTS.md` |
@@ -126,6 +126,15 @@ should be built** — most entries are ⚪ UNKNOWN provenance (see `SOURCE_CONFL
 ---
 
 ## 5. Open pull requests
+
+> **⚠️ Correction 2026-11-30 (ST-NTE-001 run 6) — every PR in the table below is closed.** Read
+> per PR via `gh api repos/Khu-el/<repo>/pulls/<n>` this run (`SYSTEM-RECORDED`): Khu-el #5 merged
+> 2026-09-30, #9 closed unmerged 2026-09-23 (superseded — `HUMAN_ACTION_REQUIRED.md` #2), #16
+> merged 2026-09-21; Neterverse_DAO #2 merged 2026-10-05, #3 merged 2026-09-30; Mental-Alchemy #2
+> merged 2026-10-05. **Open on 2026-11-30:** Khu-el #59 and #60 only — this task's own run-4 and
+> run-5 drafts, unmerged — and none in the other two repositories. This table stayed wrong for
+> roughly eight weeks while runs 1–5 reported no drift; that is the miss this correction records.
+> The original table follows, unchanged.
 
 Six across the three repositories. **None was merged, closed, rebased or pushed to in this
 session** — merging is the principal's decision, and the session's branch instruction confines
@@ -153,6 +162,9 @@ opened, so no comparison has been made.
 **This audit recorded it as something to settle before #4 merged. It merged on 2026-09-21 without
 that happening.** The duplicate source of truth the continuity rule warns against is now realized
 rather than preventable. See `SOURCE_CONFLICTS.md` SC-03 and `HUMAN_ACTION_REQUIRED.md` #3.
+
+> **Update 2026-11-30:** resolved — SC-03 closed 2026-10-04 (unrelated codebases; the standalone
+> repository archived), and `HUMAN_ACTION_REQUIRED.md` #3 is now closed against its Verify row.
 
 📎 `nte-command-center/` is deliberately **not** an npm workspace, so the root `npm test` and
 `npm run typecheck` figures in §2 **do not include it** — its suite runs from `command-center.yml`.
@@ -195,6 +207,12 @@ the six is currently reachable.**
 ---
 
 ## 8. Next automated actions, in dependency order
+
+> **Update 2026-11-30 (ST-NTE-001 run 6):** items 1–4 are done or moot — the duplication is
+> resolved (SC-03), PR #9 closed and its change ported (`HUMAN_ACTION_REQUIRED.md` #2), Pages is
+> enabled and serving (#1), and PR #5 merged on 2026-09-30. Item 5 is done in the sense written:
+> `server/` now runs 129 tests. Item 6 stands — the UI remains the largest untested surface. The
+> original list follows, unchanged.
 
 1. Resolve the PR #4 / `NTE-Command-Center` duplication question — it blocks a large merge.
 2. Decide PR #9 (conflicted) — the Pages workflow fix cannot land until it is merged or redone.
